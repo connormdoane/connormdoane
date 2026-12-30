@@ -1,6 +1,5 @@
 # I'm Connor
-I'm a Computer Science graduate from the University of Colorado Boulder pursuing a career in Software Engineering.
+I'm a Software Engineer at PlanetiQ, and I have a Computer Science degree from the University of Colorado Boulder.
 
-My projects are mostly comprised of graphics engines; raytracers in C and Rust, a raycaster, and an implementation of a Vulkan engine.
-
-I'm currently working on refreshing my knowledge of full stack web development, and hoping to deploy more web applications. I'm currently working on a productivity timer app with social media elements, stay tuned!
+My personal projects are mostly comprised of graphics engines; raytracers in C and Rust, a raycaster, and a Vulkan rendering engine.
+In addition I have been expanding my web development skills
